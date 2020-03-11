@@ -6,6 +6,9 @@ Haritha Bheemineni - 8
 Satya Anusha Prattipati - 18   
 Yamini Reddy Dontireddy- 28  
 
+**Github Link**: https://github.com/yaminireddyd/python/tree/master/lab1     
+**Video Link**: https://www.youtube.com/watch?v=pUB8pZC1tSQ
+
 ### **Overview:** 
 The assignments main agenda is to cover and learn the core python programming, machine learning concepts and also to use python in- built libraries such as Numpy, Pandas and sklearn.
 
