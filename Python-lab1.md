@@ -33,8 +33,10 @@ Method:
 
 
 **Program Snippet :**
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/1q.jpeg)
+
 **O/P Snippet:**
+![](https://github.com/yaminireddyd/python/raw/master/screenshots/1a.jpeg)
  
 **2) Concatenate two dictionaries and sort the concatenated dictionary by value.** 
 
@@ -44,9 +46,9 @@ Method:
 3.Then concatenate the given input values.
 4. Depending on the values, sort the dictionaries.     
 **Program Snippet :**
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/2q.jpeg)
 **O/P Snippet:**
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/2a.jpeg)
 
 **3)Creation of an Airline booking Reservation system**
 
@@ -59,10 +61,11 @@ Created the below classes:
 “Fare” – Inheritance concept comes into picture here in order to access the Parent classes Passenger and Baggage. The fares has been calculated and finally the ticket has been displayed.
 
 **Program Snippet:**
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/3q%20(1).png)
 
 **O/P Snippet:**
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/3q%20(2).png)
+
 **4) Fetch the clustering algorithm comparisons from the below link.**
 **https://catalog.umkc.edu/course-offerings/graduate/comp-sci/**
 
@@ -72,10 +75,10 @@ Method:
 3.	Load the extracted output into .csv file. 
 
 **Program Snippet:**
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/4.png)
 
 **O/P Snippet:**
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/4a.png)
  
 **5)Apply 3 classification algorithms Naive Bayes, SVM and KNN on the particular datasets post EDA operations and show the comparisons among classifiers the chosen data set after performing EDA and report which classifier gives a better result.**
 
@@ -88,13 +91,18 @@ Method:
 
 **Program Snippet:**
 
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/5q.jpeg)
+![](https://github.com/yaminireddyd/python/raw/master/screenshots/5q2.jpeg)
+![](https://github.com/yaminireddyd/python/raw/master/screenshots/5q3.jpeg)
+
   
 
 
 
 
 **O/P Snippet:**
+![](https://github.com/yaminireddyd/python/raw/master/screenshots/5a1.jpeg)
+![](https://github.com/yaminireddyd/python/raw/master/screenshots/5a2.jpeg)
   
 
 **Final analysis of the output:**
@@ -112,10 +120,12 @@ Method:
 5.	Finally, calculate the silhouette score evaluate the model.
 
 **Program Snippet:**
+![](https://github.com/yaminireddyd/python/raw/master/screenshots/6%20q.png)
  
 **O/P Snippet:**
  
-
+![](https://github.com/yaminireddyd/python/raw/master/screenshots/6%20(1).png)
+![](https://github.com/yaminireddyd/python/raw/master/screenshots/6%20(2).png)
  
  
 
@@ -126,11 +136,11 @@ Using elbow method , the K value is identified as 3 for the given dataset.
 Go through the text in the file, find all the sentences with the most repeated tri-grams, extract those sentences and concatenate those and print the concatenated result.
 
 **Program Snippet:**
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/7q.png)
 **O/P Snippet:**
- 
- 
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/7%20(1).png)
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/7%20(2).png)
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/7%20(3).png)
 **8) For a given dataset, create a mutile regression and evaluate the model RMSE and R2 . Also, report the observations(PRE and Post EDA improvements)**
 
 Method:
@@ -139,9 +149,12 @@ Method:
 3.	Report Pre and post EDA improvements. 
 
 **Program Snippet:**
- 
+ ![](https://github.com/yaminireddyd/python/raw/master/screenshots/8%20q.png)
 **O/P Snippet:** 
-  
+  ![](https://github.com/yaminireddyd/python/raw/master/screenshots/8%20(1).png)
+  ![](https://github.com/yaminireddyd/python/raw/master/screenshots/8%20(2).png)
+  ![](https://github.com/yaminireddyd/python/raw/master/screenshots/8%20(3).png)
+
  
 
 **Final Analysis:**
